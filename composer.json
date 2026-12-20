@@ -1,0 +1,54 @@
+{
+    "name": "netparamad/tool-promptpay",
+    "description": "PromptPay QR — zero-dependency payload library for Thai QR Payment (PHP)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "promptpay",
+        "promptpay-qr",
+        "promptpay-qr-code",
+        "promptpay-payload",
+        "promptpay-generator",
+        "thai-qr-payment",
+        "thai-qr",
+        "thai-qr-code",
+        "thai-payment",
+        "qr-code",
+        "qr-payment",
+        "qr-payload",
+        "emvco",
+        "emvco-qr",
+        "emv-qr",
+        "thailand",
+        "thb",
+        "bill-payment",
+        "bill-payment-qr"
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "NetParamad\\PromptPay\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NetParamad\\PromptPay\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "support": {
+        "issues": "https://github.com/NetParamad/tool-promptpay-php/issues",
+        "source": "https://github.com/NetParamad/tool-promptpay-php"
+    },
+    "homepage": "https://github.com/NetParamad/tool-promptpay-php#readme"
+}
