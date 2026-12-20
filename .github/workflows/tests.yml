@@ -34,6 +34,11 @@ jobs:
       - name: Run PHPUnit
         run: composer test
 
+      - name: Run examples
+        run: |
+          php examples/quickstart.php
+          php examples/render-qr.php > /dev/null
+
   conformance:
     name: Shared conformance vectors
     runs-on: ubuntu-latest
